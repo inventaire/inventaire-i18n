@@ -28,7 +28,7 @@
   "P268": "BNF",
   "P269": "idRef-ID",
   "P349": "NDL-nummer",
-  "P356": "DOI",
+  "P356": null,
   "P361": "del af",
   "P437": "distributionsformat",
   "P463": "medlem af",
@@ -105,6 +105,7 @@
   "P5571": null,
   "P5792": null,
   "P6221": null,
+  "P6262": "Fandom artikel-ID",
   "P6338": null,
   "P6634": "LinkedIn-brugerprofil",
   "P6901": null,
@@ -120,6 +121,7 @@
   "P9191": null,
   "P9432": null,
   "P9707": null,
+  "P10100": null,
   "P10836": "rentegner",
   "P10837": null,
   "P11308": null,
@@ -128,7 +130,9 @@
   "P12319": null,
   "P12351": null,
   "P12361": "Bluesky-handle",
+  "P12430": null,
   "P12852": null,
   "P13004": null,
-  "P13137": null
+  "P13137": null,
+  "P14412": null
 }

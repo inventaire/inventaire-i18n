@@ -28,7 +28,7 @@
   "P268": "BNF-ID",
   "P269": "IdRef-ID",
   "P349": "NDL-nummer",
-  "P356": "DOI",
+  "P356": null,
   "P361": "del av",
   "P437": "distribusjonsmåte",
   "P463": "medlem av",
@@ -105,6 +105,7 @@
   "P5571": null,
   "P5792": "NooSFere serie-ID",
   "P6221": null,
+  "P6262": "Fandom artikkel-ID",
   "P6338": "kolorist",
   "P6634": "LinkedIn personlig profil-ID",
   "P6901": null,
@@ -120,6 +121,7 @@
   "P9191": "håndtekster",
   "P9432": null,
   "P9707": "identifikator for GCD",
+  "P10100": "SensCritique-ID",
   "P10836": null,
   "P10837": null,
   "P11308": null,
@@ -128,7 +130,9 @@
   "P12319": null,
   "P12351": null,
   "P12361": "Bluesky-brukernavn",
+  "P12430": null,
   "P12852": null,
   "P13004": null,
-  "P13137": null
+  "P13137": null,
+  "P14412": null
 }

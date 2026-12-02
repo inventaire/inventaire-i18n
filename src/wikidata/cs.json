@@ -28,7 +28,7 @@
   "P268": "BNF ID",
   "P269": "IdRef ID",
   "P349": "NDL",
-  "P356": "DOI",
+  "P356": null,
   "P361": "část (čeho)",
   "P437": "distribuce",
   "P463": "člen (čeho)",
@@ -105,6 +105,7 @@
   "P5571": null,
   "P5792": null,
   "P6221": null,
+  "P6262": "identifikátor na Fandom.com",
   "P6338": "kolorista",
   "P6634": "ID osobního profilu na LinkedIn",
   "P6901": null,
@@ -120,6 +121,7 @@
   "P9191": null,
   "P9432": "ID GCD nakladatelství",
   "P9707": null,
+  "P10100": null,
   "P10836": null,
   "P10837": null,
   "P11308": null,
@@ -128,7 +130,9 @@
   "P12319": null,
   "P12351": null,
   "P12361": null,
+  "P12430": null,
   "P12852": null,
   "P13004": null,
-  "P13137": null
+  "P13137": null,
+  "P14412": null
 }

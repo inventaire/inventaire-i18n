@@ -28,7 +28,7 @@
   "P268": "Ranskan kansalliskirjaston tunniste",
   "P269": "idRef-tunniste",
   "P349": "NDL-tunniste",
-  "P356": "DOI",
+  "P356": null,
   "P361": "osa kohdetta",
   "P437": "jakelumuoto",
   "P463": "jäsenenä",
@@ -105,6 +105,7 @@
   "P5571": "kirjan NooSFere-tunniste",
   "P5792": "sarjan NooSFere-tunniste",
   "P6221": null,
+  "P6262": "Fandom-artikkelitunniste",
   "P6338": "koloristi",
   "P6634": "henkilön LinkedIn-tunniste",
   "P6901": null,
@@ -120,6 +121,7 @@
   "P9191": null,
   "P9432": null,
   "P9707": null,
+  "P10100": null,
   "P10836": null,
   "P10837": null,
   "P11308": null,
@@ -128,7 +130,9 @@
   "P12319": null,
   "P12351": null,
   "P12361": "Bluesky-käyttäjänimi",
+  "P12430": null,
   "P12852": null,
   "P13004": null,
-  "P13137": null
+  "P13137": null,
+  "P14412": null
 }
