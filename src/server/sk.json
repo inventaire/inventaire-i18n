@@ -11,9 +11,7 @@
   "activity_summary_meta": "Zhrnutia vašich aktivít sa zasielajú pravidelne každých %{periodicity} dní. Frekvenciu zasielania môžete zmeniť alebo zasielanie týchto e-mailov úplne zrušiť vo vašom [e-mailovom nastavení](%{settingsHref}).",
   "activity_summary_title": "Váš súhrn aktivít",
   "and_x_more_books_to_inventory": "o [%{itemsLength} viac](%{link})",
-  "author_has_new_work": "Nové dielo bolo pridané do [%{objectLabel}](%{objectUrl}): [%{subjectLabel}](%{subjectUrl})",
   "cancelled_timeline_action": "%{username} zrušil/a transakciu",
-  "collection_has_new_edition": "Nové vydanie bolo pridané: [%{subjectLabel}](%{subjectUrl})",
   "confirmed_timeline_action": "%{username} potvrdil/a prijatie knihy",
   "create_items_activity": "Nová kniha",
   "declined_timeline_action": "%{username} zamietol vašu žiadosť",
@@ -30,7 +28,6 @@
   "no_activity": "žiadna aktivita na zobrazenie",
   "reset_password_title": "Zabudli ste vaše Inventaire heslo?",
   "returned_timeline_action": "%{username} potvrdil/a, že dostal/a knihu naspäť",
-  "subject_has_new_work": "Nové dielo má túto tématiku: [%{subjectLabel}](%{subjectUrl})",
   "user_news": "Ahoj %{username}!",
   "your_item_was_requested_title": "[%{title}] %{username} si vyžiadal/a vašu knihu"
 }
