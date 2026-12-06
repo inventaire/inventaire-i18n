@@ -109,8 +109,6 @@
   "add to my inventory": "добавить в мою опись",
   "add to the series": "добавить к серии",
   "add_by_barcode_scan": "считать штрих-код вашей книги",
-  "add_item_text": "Добавление **%{label}** в вашу опись",
-  "added": "добавление",
   "added:": "добавлено:",
   "admin": "админ",
   "admin section": "админский раздел",

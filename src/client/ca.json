@@ -278,8 +278,6 @@
   "add to my inventory": "afegeix al meu inventari",
   "add to the series": "afegeix a les sèries",
   "add_by_barcode_scan": "escaneja el codi de barres del teu llibre",
-  "add_item_text": "Afegint **%{label}** al teu inventari",
-  "added": "afegit",
   "added:": "afegit:",
   "admin": "administrador",
   "admin section": "secció de l'administrador",

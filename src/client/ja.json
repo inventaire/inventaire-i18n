@@ -344,8 +344,6 @@
   "add to my inventory": "自分の書庫に追加",
   "add to the series": "シリーズに追加",
   "add_by_barcode_scan": "本のバーコードをスキャン",
-  "add_item_text": "**%{label}** をあなたの書庫に追加中",
-  "added": "追加時期",
   "added:": "追加済:",
   "admin": "管理者",
   "admin section": "管理者セクション",

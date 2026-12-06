@@ -195,8 +195,6 @@
   "add to my inventory": "添加到我的库",
   "add to the series": "添加到系列",
   "add_by_barcode_scan": "扫描您的图书的条形码",
-  "add_item_text": "添加 **%{label}** 到您的库",
-  "added": "已添加",
   "added:": "已添加：",
   "admin": "管理",
   "admin section": "管理员分区",

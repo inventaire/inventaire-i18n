@@ -11,7 +11,6 @@
   "add a new book to this shelf": "adicu novan libron al ĉi tiu breto",
   "add a picture": "adicu bildon",
   "add_by_barcode_scan": "scani strikodon de via libro",
-  "add_item_text": "Aldonante **%{label}** en vian stokon",
   "books_by_author": "%{author} - libroj",
   "delete_account_confirmation": "Ĉu vi certas ke vi volas forigi la konton \"**%{username}**\"?",
   "delete_item_confirmation": "Ĉu vi certas ke vi volas forigi **%{title}** de via stoko?",
