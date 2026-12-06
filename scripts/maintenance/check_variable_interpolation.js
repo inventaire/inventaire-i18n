@@ -5,6 +5,9 @@ import clientEnStrings from '../../src/client/en.json' with { type: 'json' }
 import { activeLanguages } from '#assets/active_languages'
 import { red } from 'tiny-chalk'
 
+const args = process.argv.slice(2)
+const langs = args.length > 0 ? args : activeLanguages
+
 const sources = {
   server: serverEnStrings,
   client: clientEnStrings,
@@ -33,7 +36,7 @@ async function checkInterpolationVariables (project, lang) {
       for (const part of translatedValueParts) {
         const sourceInterpolatedVariables = findInterpolatedVariables(sourceValuePart)
         const translatedInterpolatedVariables = findInterpolatedVariables(part)
-        if (sourceInterpolatedVariables !== translatedInterpolatedVariables) {
+        if (sourceInterpolatedVariables !== translatedInterpolatedVariables && !exceptions[project]?.[lang]?.includes(key)) {
           console.error(red('interpolation variable mismatch'), { path, key, sourceValue, sourceValuePart, translatedValue, part, sourceInterpolatedVariables, translatedInterpolatedVariables })
           errorsCount++
         }
@@ -42,8 +45,13 @@ async function checkInterpolationVariables (project, lang) {
   }
 }
 
-const args = process.argv.slice(2)
-const langs = args.length > 0 ? args : activeLanguages
+const exceptions = {
+  client: {
+    de: [
+      'loading_facets_may_take_a_while' // Litteral alternative to smart_count
+    ]
+  }
+}
 
 for (const lang of langs) {
   if (lang !== 'en') {
