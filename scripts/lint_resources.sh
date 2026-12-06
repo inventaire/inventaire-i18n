@@ -7,6 +7,23 @@ echo Linting resources
 echo Align formatting of empty files with Weblate
 sed --in-place 's/^{}$/{\n}/' src/server/*json src/client/*json
 
+echo Fix broken interpolation markup
+sed --in-place 's/% {/%{/g' src/server/*json src/client/*json
+# Can't make it work with [] character shortlist
+# sed --in-place --regexp-extended 's/%[([](\w+)[)\]]/%{\1}/g' src/server/*json src/client/*json
+# so using (|) groups instead
+sed --in-place --regexp-extended 's/%(\(|\[)(\w+)(\)|\])/%{\2}/g' src/server/*json src/client/*json
+
+sed --in-place --regexp-extended 's/ \{(\w+)\}/%{\1}/g' src/server/*json src/client/*json
+sed --in-place --regexp-extended 's/\*\*\{(\w+)\}/**%{\1}/g' src/server/*json src/client/*json
+
+echo Trim values
+sed --in-place 's/: "\s+/: "/g' src/server/*json src/client/*json
+sed --in-place 's/\s+",/",/g' src/server/*json src/client/*json
+
+echo Fix wellknown typos
+sed --in-place 's/smart_counts/smart_count/g' src/server/*json src/client/*json
+
 echo Detect suspicious html markup
 ./scripts/maintenance/detect_suspicious_html_markup.sh
 echo Remove stalled keys
