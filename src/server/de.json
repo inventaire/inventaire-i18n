@@ -42,7 +42,7 @@
   "group_acceptRequest_subject": "Deine Beitrittsanfrage zu [%{groupName}] wurde bestätigt!",
   "group_email_invitation_button": "Melde dich an und beginne Bücher mit den Mitgliedern von %{groupName} zu teilen",
   "group_email_invitation_subject": "%{username} hat dich eingeladen, der Gruppe %{groupName} auf Inventare.io beizutreten!",
-  "group_invitation_inventory": "Du kannst bereits die Bücher sehen, die Mitglieder von **%{Gruppenname}** [hier](%{pathname}) öffentlich teilen, aber du benötigst ein Konto, um Zugang zu allen Büchern zu haben, die in der Gruppe geteilt werden.",
+  "group_invitation_inventory": "Du kannst bereits die Bücher sehen, die Mitglieder von **%{groupName}** [hier](%{pathname}) öffentlich teilen, aber du benötigst ein Konto, um Zugang zu allen Büchern zu haben, die in der Gruppe geteilt werden.",
   "group_invite_button": "Öffne die Gruppenseite, um die Beitrittseinladung zu beantworten",
   "group_invite_subject": "%{actingUserUsername} hat dich zur Gruppe %{groupName} eingeladen!",
   "group_join_request_button": "Öffne die Gruppeneinstellungen, um die Anfrage von %{requesterUsername} anzunehmen oder abzulehnen",

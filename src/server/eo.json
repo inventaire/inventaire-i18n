@@ -33,7 +33,7 @@
   "group_acceptRequest_subject": "[%{groupName}] vian peton pri via membriĝo de la grupo estas akceptita!",
   "group_email_invitation_button": "Registrigu kaj ekdiskonigi librojn kun membroj de %{groupName}",
   "group_email_invitation_subject": "%{username} invitis vin membriĝi la grupon %{groupName} al Inventaire.io!",
-  "group_invitation_inventory": "Vi jam povas vidi publikaj libroj de membroj de **%{groupName}** [tie](%{pathName}), sed vi bezonas konton por atingi ĉiujn librojn ke la grupo volas diskonigi.",
+  "group_invitation_inventory": "Vi jam povas vidi publikaj libroj de membroj de **%{groupName}** [tie](%{pathname}), sed vi bezonas konton por atingi ĉiujn librojn ke la grupo volas diskonigi.",
   "group_invite_button": "iri al la paĝo de la grupo por akcepti aŭ malakcepti la inviton",
   "group_invite_subject": "%{actingUserUsername} invitis vin membriĝi la grupon %{groupName}!",
   "group_join_request_subject": "%{requesterUsername} petas membriĝi la grupon %{groupName}",
