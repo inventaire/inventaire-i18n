@@ -28,17 +28,24 @@ async function checkInterpolationVariables (project, lang) {
   for (const [ key, sourceValue ] of Object.entries(source)) {
     const translatedValue = strings[key]
     if (translatedValue) {
-      const sourceInterpolatedVariables = findInterpolatedVariables(sourceValue)
-      const translatedInterpolatedVariables = findInterpolatedVariables(translatedValue)
-      if (sourceInterpolatedVariables !== translatedInterpolatedVariables) {
-        console.error(red('interpolation variable mismatch'), { path, key, sourceValue, translatedValue, sourceInterpolatedVariables, translatedInterpolatedVariables })
-        errorsCount++
+      const sourceValuePart = sourceValue.split('||||')[0]
+      const translatedValueParts = translatedValue.split('||||')
+      for (const part of translatedValueParts) {
+        const sourceInterpolatedVariables = findInterpolatedVariables(sourceValuePart)
+        const translatedInterpolatedVariables = findInterpolatedVariables(part)
+        if (sourceInterpolatedVariables !== translatedInterpolatedVariables) {
+          console.error(red('interpolation variable mismatch'), { path, key, sourceValue, sourceValuePart, translatedValue, part, sourceInterpolatedVariables, translatedInterpolatedVariables })
+          errorsCount++
+        }
       }
     }
   }
 }
 
-for (const lang of activeLanguages) {
+const args = process.argv.slice(2)
+const langs = args.length > 0 ? args : activeLanguages
+
+for (const lang of langs) {
   if (lang !== 'en') {
     await checkInterpolationVariables('server', lang)
     await checkInterpolationVariables('client', lang)
