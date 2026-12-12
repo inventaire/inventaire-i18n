@@ -1,6 +1,7 @@
 {
   "A new edition has been added to the collection [%{subjectLabel}](%{subjectUrl})": "A new edition has been added to the collection [%{subjectLabel}](%{subjectUrl})",
   "A new edition has been attributed to [%{subjectLabel}](%{subjectUrl})": "A new edition has been attributed to [%{subjectLabel}](%{subjectUrl})",
+  "A new edition published by [%{subjectLabel}](%{subjectUrl})": "A new edition published by [%{subjectLabel}](%{subjectUrl})",
   "A new work about [%{subjectLabel}](%{subjectUrl})": "A new work about [%{subjectLabel}](%{subjectUrl})",
   "A new work has been attributed to [%{subjectLabel}](%{subjectUrl})": "A new work has been attributed to [%{subjectLabel}](%{subjectUrl})",
   "P123": "publisher",
