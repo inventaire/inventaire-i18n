@@ -4,7 +4,8 @@ set -eu
 
 echo Linting resources
 
-echo Align formatting of empty files with Weblate
+# Pre-align formatting of empty files with Weblate so that any error in the following
+# lints doesn't result in unformatted empty files that would pollute the unstaged changes
 sed --in-place 's/^{}$/{\n}/' src/server/*json src/client/*json
 
 echo Fix broken interpolation markup
@@ -38,5 +39,8 @@ sed --in-place 's/(]\s+()/](/' src/server/*json src/client/*json
 
 echo Lint French
 json-apply --in-place ./scripts/lint/french.js src/server/fr.json src/client/fr.json src/wikidata/fr.json
+
+echo Align formatting of empty files with Weblate
+sed --in-place 's/^{}$/{\n}/' src/server/*json src/client/*json
 
 echo Done
