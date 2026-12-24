@@ -1,6 +1,8 @@
 {
   "\"%{name}\" is already the group name": "\"%{name}\" is already the group name",
+  "%{count} authors": "%{count} authors",
   "**%{subjectLabel}** is a Wikidata entity, so it can't link to **[%{valueLabel}](%{valuePathname})**, which is an Inventaire entity.": "**%{subjectLabel}** is a Wikidata entity, so it can't link to **[%{valueLabel}](%{valuePathname})**, which is an Inventaire entity.",
+  "**%{username}** sent you a friend request": "**%{username}** sent you a friend request",
   "**Would you like to move [%{valueLabel}](%{valuePathname}) to Wikidata to be able to make that link?**": "**Would you like to move [%{valueLabel}](%{valuePathname}) to Wikidata to be able to make that link?**",
   "**[%{valueLabel}](%{valuePathname})** can unfortunately not be automatically moved to Wikidata, as it itself links to Inventaire entities.": "**[%{valueLabel}](%{valuePathname})** can unfortunately not be automatically moved to Wikidata, as it itself links to Inventaire entities.",
   "A collection or an edition from this publisher is missing in the common database?": "A collection or an edition from this publisher is missing in the common database?",
@@ -319,6 +321,7 @@
   "Unselect all filters": "Unselect all filters",
   "Until": "Until",
   "Updating edition…": "Updating edition…",
+  "Use as template to create a new entity": "Use as template to create a new entity",
   "Users": "Users",
   "Users and groups in the area": "Users and groups in the area",
   "Version": "Version",
