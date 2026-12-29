@@ -31,8 +31,9 @@ function prepareForSave (allProperties) {
   for (const propertyId in allProperties) {
     const { labels } = allProperties[propertyId]
     for (const lang of activeLanguagesAndMultilanguage) {
-      const label = labels[lang] != null ? labels[lang].value : null
-      labelPerLanguage[lang][propertyId] = label
+      if (labels[lang] != null) {
+        labelPerLanguage[lang][propertyId] = labels[lang].value
+      }
     }
   }
 }
