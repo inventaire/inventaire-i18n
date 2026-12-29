@@ -11,10 +11,12 @@ const serverProperties = await getComponentWikidataPropertiesIds('server')
 const clientProperties = await getComponentWikidataPropertiesIds('client')
 const properties = uniq(serverProperties.concat(clientProperties)).sort(sortPropertiesByNumericId)
 
-const urls = getManyEntities({ ids: properties, languages: activeLanguages, props: 'labels' })
+const activeLanguagesAndMultilanguage = [ 'mul', ...activeLanguages ]
+
+const urls = getManyEntities({ ids: properties, languages: activeLanguagesAndMultilanguage, props: 'labels' })
 
 const labelPerLanguage = {}
-activeLanguages.forEach(lang => labelPerLanguage[lang] = {})
+activeLanguagesAndMultilanguage.forEach(lang => labelPerLanguage[lang] = {})
 
 async function getData () {
   const allProperties = {}
@@ -28,7 +30,7 @@ async function getData () {
 function prepareForSave (allProperties) {
   for (const propertyId in allProperties) {
     const { labels } = allProperties[propertyId]
-    for (const lang of activeLanguages) {
+    for (const lang of activeLanguagesAndMultilanguage) {
       const label = labels[lang] != null ? labels[lang].value : null
       labelPerLanguage[lang][propertyId] = label
     }
@@ -36,7 +38,7 @@ function prepareForSave (allProperties) {
 }
 
 async function saveTranslationFiles () {
-  await Promise.all(activeLanguages.map(async lang => {
+  await Promise.all(activeLanguagesAndMultilanguage.map(async lang => {
     const data = labelPerLanguage[lang]
     await writeFile(`src/wikidata/${lang}.json`, JSON.stringify(data, null, 2) + '\n')
     console.log(green(`fetched: wikidata - ${lang}`))
